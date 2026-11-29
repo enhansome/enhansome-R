@@ -19,7 +19,7 @@
             "open_issues": 48,
             "owner": "tylermorganwall",
             "repo": "rayshader",
-            "stars": 2198,
+            "stars": 2200,
             "topics": []
           },
           "first_seen": "2026-08-28T11:32:02.539Z"
@@ -100,7 +100,7 @@
             "open_issues": 31,
             "owner": "randy3k",
             "repo": "radian",
-            "stars": 2298,
+            "stars": 2296,
             "topics": [
               "cli",
               "console",
@@ -325,7 +325,7 @@
             "open_issues": 115,
             "owner": "tidyverse",
             "repo": "dplyr",
-            "stars": 5090,
+            "stars": 5089,
             "topics": [
               "data-manipulation",
               "grammar",
@@ -371,7 +371,7 @@
             "open_issues": 15,
             "owner": "tidyverse",
             "repo": "tidyverse",
-            "stars": 1809,
+            "stars": 1808,
             "topics": [
               "data-science",
               "r",
@@ -396,7 +396,7 @@
             "open_issues": 64,
             "owner": "tidyverse",
             "repo": "tidyr",
-            "stars": 1448,
+            "stars": 1447,
             "topics": [
               "r",
               "tidy-data"
@@ -519,7 +519,7 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-08-18T12:04:45Z",
-            "open_issues": 48,
+            "open_issues": 49,
             "owner": "gagolews",
             "repo": "stringi",
             "stars": 321,
@@ -786,7 +786,7 @@
             "open_issues": 5,
             "owner": "tidyverse",
             "repo": "haven",
-            "stars": 462,
+            "stars": 461,
             "topics": [
               "r",
               "sas",
@@ -971,7 +971,7 @@
             "open_issues": 86,
             "owner": "thomasp85",
             "repo": "patchwork",
-            "stars": 2620,
+            "stars": 2621,
             "topics": [
               "ggplot-extension",
               "ggplot2",
@@ -1029,7 +1029,7 @@
             "open_issues": 91,
             "owner": "thomasp85",
             "repo": "gganimate",
-            "stars": 1984,
+            "stars": 1985,
             "topics": [
               "animation",
               "data-visualization",
@@ -1142,7 +1142,7 @@
             "open_issues": 57,
             "owner": "hrbrmstr",
             "repo": "waffle",
-            "stars": 797,
+            "stars": 798,
             "topics": [
               "data-visualisation",
               "data-visualization",
@@ -1218,8 +1218,8 @@
             "id": 265018270,
             "language": "C++",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-28T07:44:58Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-28T23:03:57Z",
+            "open_issues": 7,
             "owner": "nx10",
             "repo": "httpgd",
             "stars": 508,
@@ -1512,8 +1512,8 @@
             "id": 47833372,
             "language": "R",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T06:20:27Z",
-            "open_issues": 17,
+            "last_commit": "2026-11-29T07:04:01Z",
+            "open_issues": 16,
             "owner": "jbkunst",
             "repo": "highcharter",
             "stars": 743,
@@ -1849,7 +1849,7 @@
             "open_issues": 24,
             "owner": "rstudio",
             "repo": "tinytex",
-            "stars": 1190,
+            "stars": 1192,
             "topics": [
               "latex",
               "r-package",
@@ -2521,8 +2521,8 @@
             "id": 63273973,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-09T23:21:25Z",
-            "open_issues": 78,
+            "last_commit": "2026-11-28T11:59:45Z",
+            "open_issues": 79,
             "owner": "r-dbi",
             "repo": "odbc",
             "stars": 418,
@@ -2546,7 +2546,7 @@
             "id": 28823976,
             "language": "R",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T08:03:34Z",
+            "last_commit": "2026-11-29T06:20:09Z",
             "open_issues": 42,
             "owner": "r-dbi",
             "repo": "RPostgres",
@@ -2572,7 +2572,7 @@
             "id": 13610317,
             "language": "R",
             "license": "LGPL-2.1",
-            "last_commit": "2026-11-28T08:03:38Z",
+            "last_commit": "2026-11-29T07:20:15Z",
             "open_issues": 30,
             "owner": "r-dbi",
             "repo": "DBI",
@@ -2671,7 +2671,7 @@
             "id": 96334875,
             "language": "R",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T08:03:53Z",
+            "last_commit": "2026-11-29T06:18:09Z",
             "open_issues": 32,
             "owner": "r-dbi",
             "repo": "RMariaDB",
@@ -2794,7 +2794,7 @@
             "open_issues": 2006,
             "owner": "apache",
             "repo": "mxnet",
-            "stars": 20787,
+            "stars": 20786,
             "topics": [
               "mxnet"
             ]
@@ -2817,7 +2817,7 @@
             "open_issues": 473,
             "owner": "meta",
             "repo": "prophet",
-            "stars": 20508,
+            "stars": 20509,
             "topics": [
               "forecasting",
               "python",
@@ -2884,7 +2884,7 @@
             "open_issues": 31,
             "owner": "google",
             "repo": "CausalImpact",
-            "stars": 1868,
+            "stars": 1867,
             "topics": []
           },
           "first_seen": "2026-08-28T11:32:02.539Z"
@@ -3014,8 +3014,8 @@
             "id": 6629252,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-24T14:10:43Z",
-            "open_issues": 198,
+            "last_commit": "2026-11-28T23:04:27Z",
+            "open_issues": 194,
             "owner": "lme4",
             "repo": "lme4",
             "stars": 699,
@@ -3375,8 +3375,8 @@
             "id": 6629252,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-24T14:10:43Z",
-            "open_issues": 198,
+            "last_commit": "2026-11-28T23:04:27Z",
+            "open_issues": 194,
             "owner": "lme4",
             "repo": "lme4",
             "stars": 699,
@@ -3740,8 +3740,8 @@
             "id": 159560389,
             "language": "R",
             "license": "MIT",
-            "last_commit": "2026-11-28T05:10:43Z",
-            "open_issues": 101,
+            "last_commit": "2026-11-29T07:29:15Z",
+            "open_issues": 100,
             "owner": "rstudio",
             "repo": "renv",
             "stars": 1167,
@@ -3786,8 +3786,8 @@
             "id": 295311,
             "language": "R",
             "license": "NOASSERTION",
-            "last_commit": "2026-09-30T18:51:20Z",
-            "open_issues": 45,
+            "last_commit": "2026-11-29T04:55:03Z",
+            "open_issues": 42,
             "owner": "r-lib",
             "repo": "testthat",
             "stars": 945,
@@ -3904,8 +3904,8 @@
             "id": 28287105,
             "language": "R",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T20:11:07Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-28T18:38:01Z",
+            "open_issues": 2,
             "owner": "r-lib",
             "repo": "covr",
             "stars": 350,
@@ -4339,7 +4339,7 @@
                     "open_issues": 7,
                     "owner": "hadley",
                     "repo": "stats337",
-                    "stars": 1606,
+                    "stars": 1605,
                     "topics": [
                       "data-science",
                       "teaching"
@@ -4609,7 +4609,7 @@
                 "open_issues": 7,
                 "owner": "hadley",
                 "repo": "stats337",
-                "stars": 1606,
+                "stars": 1605,
                 "topics": [
                   "data-science",
                   "teaching"
@@ -4684,7 +4684,7 @@
                 "open_issues": 473,
                 "owner": "meta",
                 "repo": "prophet",
-                "stars": 20508,
+                "stars": 20509,
                 "topics": [
                   "forecasting",
                   "python",
@@ -4709,7 +4709,7 @@
                 "open_issues": 86,
                 "owner": "thomasp85",
                 "repo": "patchwork",
-                "stars": 2620,
+                "stars": 2621,
                 "topics": [
                   "ggplot-extension",
                   "ggplot2",
@@ -4735,7 +4735,7 @@
                 "open_issues": 15,
                 "owner": "tidyverse",
                 "repo": "tidyverse",
-                "stars": 1809,
+                "stars": 1808,
                 "topics": [
                   "data-science",
                   "r",
@@ -4810,7 +4810,7 @@
                 "open_issues": 45,
                 "owner": "yihui",
                 "repo": "xaringan",
-                "stars": 1525,
+                "stars": 1524,
                 "topics": [
                   "markdown",
                   "naruto",
@@ -4990,8 +4990,8 @@
                 "id": 28287105,
                 "language": "R",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T20:11:07Z",
-                "open_issues": 4,
+                "last_commit": "2026-11-28T18:38:01Z",
+                "open_issues": 2,
                 "owner": "r-lib",
                 "repo": "covr",
                 "stars": 350,
@@ -5074,7 +5074,7 @@
             "open_issues": 10,
             "owner": "jnv",
             "repo": "lists",
-            "stars": 11684,
+            "stars": 11687,
             "topics": [
               "awesome",
               "awesome-list",
@@ -5117,7 +5117,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:05:38.583Z",
+    "last_updated": "2026-11-29T07:43:03.348Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome R packages, frameworks and software.",
